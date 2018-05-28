@@ -2,9 +2,9 @@ Thoái hóa khớp dấn đến sụn khớp bị bào mòn và kéo theo nhữn
 
 **Nội Dung Liên Quan:**
 
-1. Top 4 bài tập hỗ trợ chữa phồng đĩa đệm l4-l5 hiệu quả
-2. Bệnh viêm khớp dạng thấp nên ăn và kiêng gì?
-3. Bí quyết trị gai cột sống hiệu quả bằng xương rồng
+1. [Top 4 bài tập hỗ trợ chữa phồng đĩa đệm l4-l5 hiệu quả](http://www.thoaihoacotsongco.com/bai-tap-chua-phong-dia-dem-l4-l5.html)
+2. [Bệnh viêm khớp dạng thấp nên ăn và kiêng gì?](http://www.thoaihoacotsongco.com/benh-viem-khop-dang-thap-nen-an-va-kieng-gi.html)
+3. [Bí quyết trị gai cột sống hiệu quả bằng xương rồng](http://www.thoaihoacotsongco.com/tri-gai-cot-song-bang-xuong-rong.html)
 ## Tại sao cần phải bổ sung chất nhờn cho khớp?
 Việc thiếu chất nhờn hay còn gọi là dịch nhờn là một trong những nguyên nhân chính dẫn khiến các đầu khớp bị khô và bị bào mòn và tình trạng thoái hóa khớp diễn ra nhanh chóng với mức độ trầm trọng hơn rất nhiều tùy tình trạng khô chất nhờn ở từng bệnh nhân.
 
